@@ -35,7 +35,7 @@
 <br>
   <button id="foodBtn"><img src="food2.svg"><br>الطعام</button>
   <button id="drinkBtn"><img src="drink2.svg"><br>الشراب</button>
-  <button id="gamesBtn"><img src="games.svg"><br>الألعاب</button>
+  <button id="clothesBtn"><img src="clothes2.svg"><br>الملابس</button>
   <br>
 </div>
 
@@ -57,14 +57,14 @@
   <button><img src="nesquik.svg"><br>نسكويك</button>
   <button><img src="milk.svg"><br>لبن</button>
 </div>
-<div id="gamesPage" style="display:none">
-  <h2>الألعاب</h2>
-  <button id="gamesBackBtn">رجوع</button>
+<div id="clothesPage" style="display:none">
+  <h2>الملابس</h2>
+  <button id="clothesBackBtn">رجوع</button>
   <br>
-  <button><img src="ball.svg"><br>كورة</button>
-  <button><img src="toy-car.svg"><br>عربية لعبة</button>
-  <button><img src="blocks.svg"><br>مكعبات</button>
-  <button><img src="doll.svg"><br>عروسة</button>
+  <button><img src="tshirt.svg"><br>تيشيرت</button>
+  <button><img src="pants.svg"><br>بنطلون</button>
+  <button><img src="dress.svg"><br>فستان</button>
+  <button><img src="shoes.svg"><br>جزمة</button>
 </div>
   <script>
 document.getElementById("childBtn").onclick = function() {
@@ -106,13 +106,13 @@ document.getElementById("drinkBackBtn").onclick = function() {
   document.getElementById("wantPage").style.display = "block";
 };
 
-document.getElementById("gamesBtn").onclick = function() {
+document.getElementById("clothesBtn").onclick = function() {
   document.getElementById("wantPage").style.display = "none";
-  document.getElementById("gamesPage").style.display = "block";
+  document.getElementById("clothesPage").style.display = "block";
 };
 
-document.getElementById("gamesBackBtn").onclick = function() {
-  document.getElementById("gamesPage").style.display = "none";
+document.getElementById("clothesBackBtn").onclick = function() {
+  document.getElementById("clothesPage").style.display = "none";
   document.getElementById("wantPage").style.display = "block";
 };
 </script>
