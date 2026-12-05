@@ -156,6 +156,15 @@ function playSentence() {
     new Audio(sounds[lastSound]).play();
   }
 }
+    document.getElementById("feelBtn").onclick = function() {
+  document.getElementById("childPage").style.display = "none";
+  document.getElementById("feelPage").style.display = "block";
+};
+
+document.getElementById("feelBackBtn").onclick = function() {
+  document.getElementById("feelPage").style.display = "none";
+  document.getElementById("childPage").style.display = "block";
+};
 </script>
 </body>
 </html>
