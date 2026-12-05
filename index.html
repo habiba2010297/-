@@ -17,15 +17,29 @@
   <div id="childPage" style="display:none">
   <h2>أهلاً بيك</h2>
   <button><img src="feel.svg"><br>أشعر</button>
- <button id="wantBtn"><img src="want.svg"><br>أريد</button>
+  <button id="wantBtn"><img src="want.svg"><br>أريد</button>
   <button><img src="play.svg"><br>ألعب</button>
   <button><img src="need.svg"><br>أحتاج</button>
   <button><img src="help.svg"><br>مساعدة</button>
   <button><img src="day.svg"><br>يومي</button>
 </div>
+<div id="wantPage" style="display:none">
+  <h2>أريد</h2>
+  <button>الطعام</button>
+  <button>الشراب</button>
+  <button>الملابس</button>
+  <br>
+  <button><img src="taameya.svg"><br>طعمية</button>
+  <button><img src="foul.svg"><br>فول</button>
+  <button><img src="bread.svg"><br>عيش بلدي</button>
+  <button><img src="koshari.svg"><br>كشري</button>
+</div>
   <script>
 document.getElementById("childBtn").onclick = function() {
   document.getElementById("childPage").style.display = "block";
+};
+document.getElementById("wantBtn").onclick = function() {
+  document.getElementById("wantPage").style.display = "block";
 };
 </script>
 </body>
