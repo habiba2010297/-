@@ -132,3 +132,14 @@ All 4 are real photographs (no AI/cartoon/emoji/watermark), square-cropped/resiz
 | head | راسي | https://www.pexels.com/photo/a-boy-wearing-long-sleeves-sweater-pulling-his-hair-7929277/ | https://images.pexels.com/photos/7929277/pexels-photo-7929277.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Mikhail Nilov | Unverified — no Egypt evidence on source. Child holding his head with both hands. |
 | hand | إيدي | https://www.pexels.com/photo/close-up-photo-of-baby-s-hand-with-bandage-8669770/ | https://images.pexels.com/photos/8669770/pexels-photo-8669770.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Ron Lach | Unverified — no Egypt evidence on source. Close-up of a child's hand with a bandage on one finger. |
 | leg | رجلي | https://www.pexels.com/photo/a-person-with-orthopedic-cast-on-her-ankle-6191215/ | https://images.pexels.com/photos/6191215/pexels-photo-6191215.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — cottonbro studio | Unverified — no Egypt evidence on source. Child's lower leg/foot in a cast; a toy wand is also visible at the edge. |
+
+# «ألعب» screen — real photograph provenance
+
+All 4 are real photographs (no AI/cartoon/emoji/watermark), square-cropped/resized to 600×600 JPG, embedded in `real-ball.svg`, `real-toy-car.svg`, `real-blocks.svg`, and `real-doll.svg`, and visually inspected on a contact sheet (`play-contact.jpg`).
+
+| key | label | source page URL | image URL | license / attribution | Egypt evidence |
+|---|---|---|---|---|---|
+| ball | كورة | https://commons.wikimedia.org/wiki/File:Boys_playing_street_football_in_Egypt.jpg | https://upload.wikimedia.org/wikipedia/commons/1/13/Boys_playing_street_football_in_Egypt.jpg | CC BY-SA 4.0 — Mohamed Hozyen Ahmed | **Egypt-verified:** street football at Al-Mu'izz Street by Al-Hakim Mosque, Cairo (coords 30.054859, 31.263158); different crop of the same source as `play`. Ball and players clearly visible. |
+| toy-car | عربية لعبة | https://www.pexels.com/photo/girl-in-gray-sweater-playing-with-plastic-toy-car-4484789/ | https://images.pexels.com/photos/4484789/pexels-photo-4484789.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Polesie Toys | Unverified — no Egypt evidence on source. Girl playing with a large colourful toy car/bus. |
+| blocks | مكعبات | https://www.pexels.com/photo/a-child-playing-with-wooden-blocks-7301350/ | https://images.pexels.com/photos/7301350/pexels-photo-7301350.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Ksenia Chernaya | Unverified — no Egypt evidence on source. Child with a clear tower of colourful wooden blocks. |
+| doll | عروسة | https://www.pexels.com/photo/a-girl-playing-a-doll-8535179/ | https://images.pexels.com/photos/8535179/pexels-photo-8535179.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Ksenia Chernaya | Unverified — no Egypt evidence on source. Girl holding an orange doll by a toy cot. |
