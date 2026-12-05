@@ -121,3 +121,14 @@ All files are real photographs (no AI, cartoon, emoji, or watermarked images), s
 - Egypt-verified: milk, happy (2/10).
 - Origin unverified (real photo, clear subject, no Egypt evidence): tshirt, pants, dress, shoes, sad, scared, tired, pain (8/10).
 - Egypt-located candidates for dress/shoes (Alexandria museum girl, Alexandria shoe shop) were rejected on visual inspection because the subject was too small/distant to read clearly for a child; clarity was prioritised and the substitution is recorded honestly above.
+
+# Body-part screen — real photograph provenance
+
+All 4 are real photographs (no AI/cartoon/emoji/watermark), square-cropped/resized to 600×600 JPG, embedded in `real-stomach.svg`, `real-head.svg`, `real-hand.svg`, and `real-leg.svg`, and visually inspected on a contact sheet. No Egypt-location evidence was found for any of these four; origin is honestly unverified for all.
+
+| key | label | source page URL | image URL | license / attribution | Egypt evidence |
+|---|---|---|---|---|---|
+| stomach | بطني | https://commons.wikimedia.org/wiki/File:Pediatric_check-up_with_a_doctor_examining_a_child%27s_abdomen_during_a_clinic_visit.jpg | https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pediatric_check-up_with_a_doctor_examining_a_child%27s_abdomen_during_a_clinic_visit.jpg/960px-Pediatric_check-up_with_a_doctor_examining_a_child%27s_abdomen_during_a_clinic_visit.jpg | CC BY 2.0 — Shixart1985 | Unverified — no Egypt evidence on source. Doctor's hands on a child's clearly visible abdomen. |
+| head | راسي | https://www.pexels.com/photo/a-boy-wearing-long-sleeves-sweater-pulling-his-hair-7929277/ | https://images.pexels.com/photos/7929277/pexels-photo-7929277.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Mikhail Nilov | Unverified — no Egypt evidence on source. Child holding his head with both hands. |
+| hand | إيدي | https://www.pexels.com/photo/close-up-photo-of-baby-s-hand-with-bandage-8669770/ | https://images.pexels.com/photos/8669770/pexels-photo-8669770.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Ron Lach | Unverified — no Egypt evidence on source. Close-up of a child's hand with a bandage on one finger. |
+| leg | رجلي | https://www.pexels.com/photo/a-person-with-orthopedic-cast-on-her-ankle-6191215/ | https://images.pexels.com/photos/6191215/pexels-photo-6191215.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — cottonbro studio | Unverified — no Egypt evidence on source. Child's lower leg/foot in a cast; a toy wand is also visible at the edge. |
