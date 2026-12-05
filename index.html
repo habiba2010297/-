@@ -57,6 +57,15 @@
   <button><img src="nesquik.svg"><br>نسكويك</button>
   <button><img src="milk.svg"><br>لبن</button>
 </div>
+<div id="gamesPage" style="display:none">
+  <h2>الألعاب</h2>
+  <button id="gamesBackBtn">رجوع</button>
+  <br>
+  <button><img src="ball.svg"><br>كورة</button>
+  <button><img src="toy-car.svg"><br>عربية لعبة</button>
+  <button><img src="blocks.svg"><br>مكعبات</button>
+  <button><img src="doll.svg"><br>عروسة</button>
+</div>
   <script>
 document.getElementById("childBtn").onclick = function() {
   document.getElementById("rolePage").style.display = "none";
@@ -94,6 +103,16 @@ document.getElementById("childBackBtn").onclick = function() {
 
 document.getElementById("drinkBackBtn").onclick = function() {
   document.getElementById("drinkPage").style.display = "none";
+  document.getElementById("wantPage").style.display = "block";
+};
+
+document.getElementById("gamesBtn").onclick = function() {
+  document.getElementById("wantPage").style.display = "none";
+  document.getElementById("gamesPage").style.display = "block";
+};
+
+document.getElementById("gamesBackBtn").onclick = function() {
+  document.getElementById("gamesPage").style.display = "none";
   document.getElementById("wantPage").style.display = "block";
 };
 </script>
