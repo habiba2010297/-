@@ -30,7 +30,7 @@
   <button id="feelBtn"><img src="real-feel.svg"><br>أشعر</button>
   <button id="wantBtn"><img src="real-want.svg"><br>أريد</button>
  <button id="playBtn"><img src="real-play.svg"><br>ألعب</button>
-  <button><img src="real-need.svg"><br>أحتاج</button>
+    <button id="needBtn"><img src="real-need.svg"><br>أحتاج</button>
   <button><img src="real-help.svg"><br>مساعدة</button>
   <button><img src="real-day.svg"><br>يومي</button>
 </div>
@@ -99,7 +99,16 @@
   <button onclick="chooseFeeling('أنا عايز ألعب','بالمكعبات','','blocks')"><img src="real-blocks.svg"><br>مكعبات</button>
   <button onclick="chooseFeeling('أنا عايز ألعب','بالعروسة','','doll')"><img src="real-doll.svg"><br>عروسة</button>
 </div>
-  <script src="sounds.js?v=5"></script>
+  <div id="needPage" style="display:none">
+  <h2>أحتاج</h2>
+  <button id="needBackBtn">رجوع</button>
+  <br>
+  <button onclick="chooseFeeling('أنا عايز','أدخل الحمام','','bathroom')"><img src="real-bathroom.svg"><br>حمام</button>
+  <button onclick="chooseFeeling('أنا عايز','أنام','','sleep')"><img src="real-sleep.svg"><br>أنام</button>
+  <button onclick="chooseFeeling('أنا عايز','أغسل إيدي','','wash')"><img src="real-wash.svg"><br>أغسل إيدي</button>
+  <button onclick="chooseFeeling('أنا عايز','أخرج','','goout')"><img src="real-goout.svg"><br>أخرج</button>
+</div>
+  <script src="sounds.js?v=6"></script>
   <script>
 document.getElementById("childBtn").onclick = function() {
   document.getElementById("rolePage").style.display = "none";
@@ -244,6 +253,17 @@ document.getElementById("playBackBtn").onclick = function() {
   document.getElementById("childPage").style.display = "block";
   hideSentence();
 };
+  document.getElementById("needBtn").onclick = function() {
+  document.getElementById("childPage").style.display = "none";
+  document.getElementById("needPage").style.display = "block";
+  showSentence();
+  resetSentence("أنا عايز", "");
+};
+document.getElementById("needBackBtn").onclick = function() {
+  document.getElementById("needPage").style.display = "none";
+  document.getElementById("childPage").style.display = "block";
+  hideSentence();
+};  
 </script>
 </body>
 </html>
