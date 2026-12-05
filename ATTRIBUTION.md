@@ -154,3 +154,14 @@ All 4 are real photographs (no AI/cartoon/emoji/watermark), square-cropped/resiz
 | sleep | أنام | https://www.pexels.com/photo/a-young-girl-sleeping-on-the-bed-6670075/ | https://images.pexels.com/photos/6670075/pexels-photo-6670075.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — cottonbro studio | Unverified — no Egypt evidence on source. Child asleep on pillow under blanket. |
 | wash | أغسل إيدي | https://www.pexels.com/photo/ethnic-mother-and-daughter-washing-hands-together-in-bathroom-4474061/ | https://images.pexels.com/photos/4474061/pexels-photo-4474061.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Ketut Subiyanto | Unverified — no Egypt evidence on source. Mother and daughter washing hands at bathroom sink with running water. |
 | goout | أخرج | https://www.pexels.com/photo/a-kid-going-out-of-the-house-11427198/ | https://images.pexels.com/photos/11427198/pexels-photo-11427198.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Mehmet Turgut Kirkgoz | Non-Egyptian — source location Nepal. Boy stepping out of a house doorway. |
+
+# «مساعدة» screen — real photograph provenance
+
+All 4 are real photographs (no AI/cartoon/emoji/watermark), square-cropped/resized to 600×600 JPG, embedded in `real-helpme.svg`, `real-dontknow.svg`, `real-come.svg`, and `real-wait.svg`, and visually inspected on a contact sheet (`help-contact.jpg`). No Egypt-location evidence was found for any of these four; origin is honestly unverified for all.
+
+| key | label | source page URL | image URL | license / attribution | Egypt evidence |
+|---|---|---|---|---|---|
+| helpme | ساعدني | https://www.pexels.com/photo/teacher-helping-boy-with-homework-5303648/ | https://images.pexels.com/photos/5303648/pexels-photo-5303648.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Tima Miroshnichenko | Unverified — no Egypt evidence on source. Adult guiding a young boy with homework at a desk. |
+| dontknow | مش عارف | https://www.pexels.com/photo/confused-young-girl-in-denim-shirt-4680619/ | https://images.pexels.com/photos/4680619/pexels-photo-4680619.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Skyler Ewing | Unverified — no Egypt evidence on source. Young girl with a clear confused/unsure expression. |
+| come | تعال | https://www.pexels.com/photo/a-child-at-school-18830333/ | https://images.pexels.com/photos/18830333/pexels-photo-18830333.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Muziyan Du | Unverified — no Egypt evidence on source. Child reaching a hand out toward the viewer in a classroom. |
+| wait | استنى | https://www.pexels.com/photo/close-up-photo-of-right-hand-3872334/ | https://images.pexels.com/photos/3872334/pexels-photo-3872334.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Andrea Piacquadio | Unverified — no Egypt evidence on source. Close-up open palm in a stop/pause gesture. |
