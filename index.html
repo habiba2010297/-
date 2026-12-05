@@ -37,12 +37,16 @@
   <button id="drinkBtn"><img src="drink.svg"><br>الشراب</button>
   <button><img src="clothes.svg"><br>الملابس</button>
   <br>
-  <div id="foodPage" style="display:none">
+</div>
+
+<div id="foodPage" style="display:none">
+  <h2>الطعام</h2>
+  <button id="foodBackBtn">رجوع</button>
+  <br>
   <button><img src="taameya.svg"><br>طعمية</button>
   <button><img src="foul.svg"><br>فول</button>
   <button><img src="bread.svg"><br>عيش بلدي</button>
   <button><img src="koshari.svg"><br>كشري</button>
-   </div> 
 </div>
   <script>
 document.getElementById("childBtn").onclick = function() {
@@ -54,7 +58,13 @@ document.getElementById("wantBtn").onclick = function() {
   document.getElementById("wantPage").style.display = "block";
 };
    document.getElementById("foodBtn").onclick = function() {
+  document.getElementById("wantPage").style.display = "none";
   document.getElementById("foodPage").style.display = "block";
+};
+
+document.getElementById("foodBackBtn").onclick = function() {
+  document.getElementById("foodPage").style.display = "none";
+  document.getElementById("wantPage").style.display = "block";
 }; 
     document.getElementById("startBtn").onclick = function() {
   document.getElementById("startPage").style.display = "none";
