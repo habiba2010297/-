@@ -3,9 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <title>تفاهم</title>
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
+  <div id="sentence" style="display:none">
+    جملتي: أنا عايز <span id="sentenceWord"></span>
+    <button id="sentenceDelete" style="display:none" onclick="deleteWord()">×</button>
+    <button id="sentenceSound" style="display:none" onclick="playSentence()">اسمع</button>
+  </div>
   <div id="startPage">
   <h1>تفاهم</h1>
   <p>اهلا بك في تفاهم</p>
@@ -43,33 +48,35 @@
   <h2>الطعام</h2>
   <button id="foodBackBtn">رجوع</button>
   <br>
-  <button><img src="taameya.svg"><br>طعمية</button>
-  <button><img src="foul.svg"><br>فول</button>
-  <button><img src="bread.svg"><br>عيش بلدي</button>
-  <button><img src="koshari.svg"><br>كشري</button>
+  <button onclick="chooseWord('طعمية','taameya')"><img src="taameya.svg"><br>طعمية</button>
+  <button onclick="chooseWord('فول','foul')"><img src="foul.svg"><br>فول</button>
+  <button onclick="chooseWord('عيش بلدي','bread')"><img src="bread.svg"><br>عيش بلدي</button>
+  <button onclick="chooseWord('كشري','koshari')"><img src="koshari.svg"><br>كشري</button>
 </div>
   <div id="drinkPage" style="display:none">
   <h2>الشراب</h2>
   <button id="drinkBackBtn">رجوع</button>
   <br>
-  <button><img src="water.svg"><br>ميه</button>
-  <button><img src="sugarcane.svg"><br>عصير قصب</button>
-  <button><img src="nesquik.svg"><br>نسكويك</button>
-  <button><img src="milk.svg"><br>لبن</button>
+  <button onclick="chooseWord('ميه','water')"><img src="water.svg"><br>ميه</button>
+  <button onclick="chooseWord('عصير قصب','sugarcane')"><img src="sugarcane.svg"><br>عصير قصب</button>
+  <button onclick="chooseWord('نسكويك','nesquik')"><img src="nesquik.svg"><br>نسكويك</button>
+  <button onclick="chooseWord('لبن','milk')"><img src="milk.svg"><br>لبن</button>
 </div>
 <div id="clothesPage" style="display:none">
   <h2>الملابس</h2>
   <button id="clothesBackBtn">رجوع</button>
   <br>
-  <button><img src="tshirt.svg"><br>تيشيرت</button>
-  <button><img src="pants.svg"><br>بنطلون</button>
-  <button><img src="dress.svg"><br>فستان</button>
-  <button><img src="shoes.svg"><br>جزمة</button>
+  <button onclick="chooseWord('تيشيرت','tshirt')"><img src="tshirt.svg"><br>تيشيرت</button>
+  <button onclick="chooseWord('بنطلون','pants')"><img src="pants.svg"><br>بنطلون</button>
+  <button onclick="chooseWord('فستان','dress')"><img src="dress.svg"><br>فستان</button>
+  <button onclick="chooseWord('جزمة','shoes')"><img src="shoes.svg"><br>جزمة</button>
 </div>
+  <script src="sounds.js?v=1"></script>
   <script>
 document.getElementById("childBtn").onclick = function() {
   document.getElementById("rolePage").style.display = "none";
   document.getElementById("childPage").style.display = "block";
+  document.getElementById("sentence").style.display = "block";
 };
 document.getElementById("wantBtn").onclick = function() {
   document.getElementById("childPage").style.display = "none";
@@ -95,6 +102,7 @@ document.getElementById("foodBackBtn").onclick = function() {
 document.getElementById("childBackBtn").onclick = function() {
   document.getElementById("childPage").style.display = "none";
   document.getElementById("rolePage").style.display = "block";
+  document.getElementById("sentence").style.display = "none";
 };
     document.getElementById("drinkBtn").onclick = function() {
   document.getElementById("wantPage").style.display = "none";
@@ -115,6 +123,29 @@ document.getElementById("clothesBackBtn").onclick = function() {
   document.getElementById("clothesPage").style.display = "none";
   document.getElementById("wantPage").style.display = "block";
 };
+
+let lastSound = "";
+
+function chooseWord(word, sound) {
+  document.getElementById("sentenceWord").innerText = word;
+  document.getElementById("sentenceDelete").style.display = "inline";
+  document.getElementById("sentenceSound").style.display = "inline";
+  lastSound = sound;
+  new Audio(sounds[sound]).play();
+}
+
+function deleteWord() {
+  document.getElementById("sentenceWord").innerText = "";
+  document.getElementById("sentenceDelete").style.display = "none";
+  document.getElementById("sentenceSound").style.display = "none";
+  lastSound = "";
+}
+
+function playSentence() {
+  if (lastSound != "") {
+    new Audio(sounds[lastSound]).play();
+  }
+}
 </script>
 </body>
 </html>

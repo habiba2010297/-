@@ -4,6 +4,7 @@ body {
   background-color: #fff8e7;
   max-width: 450px;
   margin: auto;
+  padding-top: 70px;
 }
 
 button {
@@ -25,4 +26,21 @@ img {
   display: block;
   width: 100%;
   height: auto;
+}
+
+#sentence {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  background-color: white;
+  padding: 10px;
+  font-size: 22px;
+  z-index: 10;
+}
+
+#sentence button {
+  width: auto;
+  max-width: none;
+  padding: 5px 12px;
 }
