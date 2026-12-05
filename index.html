@@ -75,22 +75,22 @@
   <h2>أشعر</h2>
   <button id="feelBackBtn">رجوع</button>
   <br>
-  <button><img src="real-happy.svg"><br>مبسوط</button>
-  <button><img src="real-sad.svg"><br>زعلان</button>
-  <button><img src="real-scared.svg"><br>خايف</button>
-  <button><img src="real-tired.svg"><br>تعبان</button>
+  <button onclick="playSound('happy')"><img src="real-happy.svg"><br>مبسوط</button>
+  <button onclick="playSound('sad')"><img src="real-sad.svg"><br>زعلان</button>
+  <button onclick="playSound('scared')"><img src="real-scared.svg"><br>خايف</button>
+  <button onclick="playSound('tired')"><img src="real-tired.svg"><br>تعبان</button>
  <button id="painBtn"><img src="real-pain.svg"><br>بيوجعني</button>
 </div>
   <div id="painPage" style="display:none">
   <h2>إيه اللي بيوجعك؟</h2>
   <button id="painBackBtn">رجوع</button>
   <br>
-  <button><img src="real-stomach.svg"><br>بطني</button>
-  <button><img src="real-head.svg"><br>راسي</button>
-  <button><img src="real-hand.svg"><br>إيدي</button>
-  <button><img src="real-leg.svg"><br>رجلي</button>
+  <button onclick="playSound('stomach')"><img src="real-stomach.svg"><br>بطني</button>
+  <button onclick="playSound('head')"><img src="real-head.svg"><br>راسي</button>
+  <button onclick="playSound('hand')"><img src="real-hand.svg"><br>إيدي</button>
+  <button onclick="playSound('leg')"><img src="real-leg.svg"><br>رجلي</button>
 </div>
-  <script src="sounds.js?v=2"></script>
+  <script src="sounds.js?v=3"></script>
   <script>
 document.getElementById("childBtn").onclick = function() {
   document.getElementById("rolePage").style.display = "none";
@@ -195,6 +195,9 @@ document.getElementById("painBackBtn").onclick = function() {
   document.getElementById("painPage").style.display = "none";
   document.getElementById("feelPage").style.display = "block";
 };
+function playSound(sound) {
+  new Audio(sounds[sound]).play();
+}
 </script>
 </body>
 </html>
