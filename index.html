@@ -7,7 +7,7 @@
 </head>
 <body>
   <div id="sentence" style="display:none">
-    جملتي: أنا عايز <span id="sentenceWord"></span>
+    جملتي: <span id="sentenceStart">أنا عايز</span> <span id="sentenceWord"></span>
     <button id="sentenceDelete" style="display:none" onclick="deleteWord()">×</button>
     <button id="sentenceSound" style="display:none" onclick="playSentence()">اسمع</button>
   </div>
@@ -81,7 +81,7 @@
   <button><img src="tired.svg"><br>تعبان</button>
   <button><img src="pain.svg"><br>بيوجعني</button>
 </div>
-  <script src="sounds.js?v=1"></script>
+  <script src="sounds.js?v=2"></script>
   <script>
 document.getElementById("childBtn").onclick = function() {
   document.getElementById("rolePage").style.display = "none";
@@ -137,6 +137,7 @@ document.getElementById("clothesBackBtn").onclick = function() {
 let lastSound = "";
 
 function chooseWord(word, sound) {
+  document.getElementById("sentenceStart").innerText = "أنا عايز";
   document.getElementById("sentenceWord").innerText = word;
   document.getElementById("sentenceDelete").style.display = "inline";
   document.getElementById("sentenceSound").style.display = "inline";
