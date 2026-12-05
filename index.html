@@ -20,6 +20,8 @@
     </div>
   <div id="childPage" style="display:none">
   <h2>أهلاً بيك</h2>
+  <button id="childBackBtn">رجوع</button>
+  <br>
   <button><img src="feel.svg"><br>أشعر</button>
   <button id="wantBtn"><img src="want.svg"><br>أريد</button>
   <button><img src="play.svg"><br>ألعب</button>
@@ -29,7 +31,7 @@
 </div>
 <div id="wantPage" style="display:none">
   <h2>أريد</h2>
-  <button id="backBtn">رجوع</button>
+  <button id="wantBackBtn">رجوع</button>
 <br>
   <button id="foodBtn">الطعام</button>
   <button>الشراب</button>
@@ -58,9 +60,13 @@ document.getElementById("wantBtn").onclick = function() {
   document.getElementById("startPage").style.display = "none";
   document.getElementById("rolePage").style.display = "block";
 };
-    document.getElementById("backBtn").onclick = function() {
+    document.getElementById("wantBackBtn").onclick = function() {
   document.getElementById("wantPage").style.display = "none";
   document.getElementById("childPage").style.display = "block";
+};
+document.getElementById("childBackBtn").onclick = function() {
+  document.getElementById("childPage").style.display = "none";
+  document.getElementById("rolePage").style.display = "block";
 };
 </script>
 </body>
