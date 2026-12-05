@@ -10,9 +10,23 @@
   <p>اهلا بك في تفاهم</p>
   <button>ابدأ</button>
   <h2>من يستخدم التطبيق؟</h2>
-<button>الطفل</button>
+<button id="childBtn">الطفل</button>
 <button>الأخصائي</button>
 <button>معلمة</button>
 <button>ولي أمر</button>
+  <div id="childPage" style="display:none">
+  <h2>أهلاً بيك</h2>
+  <button>أشعر</button>
+  <button>أريد</button>
+  <button>ألعب</button>
+  <button>أحتاج</button>
+  <button>مساعدة</button>
+  <button>يومي</button>
+</div>
+  <script>
+document.getElementById("childBtn").onclick = function() {
+  document.getElementById("childPage").style.display = "block";
+};
+</script>
 </body>
 </html>
