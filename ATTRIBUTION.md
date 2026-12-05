@@ -1,0 +1,123 @@
+# Real-photo provenance — «تفاهم»
+
+
+All current app pictures below are real photographs, not AI-generated. Egypt evidence is recorded per image; unverified/non-Egypt origins are stated honestly.
+
+
+# Group A — real photograph provenance
+
+All files are real photographs (no AI, cartoon, emoji, or watermark), square-cropped and resized to 600×600 JPG. Cropping/resizing was applied to every image; keep the attribution and licence below with any reuse.
+
+| Key | Label | Source page URL | Image URL | Licence / attribution | Egypt evidence |
+|---|---|---|---|---|---|
+| child | الطفل | https://commons.wikimedia.org/wiki/File:Nubian_child_2.jpg | https://upload.wikimedia.org/wikipedia/commons/8/8b/Nubian_child_2.jpg | CC BY-SA 4.0 — Mohammed Moussa | **Egypt-verified:** Commons categories “Boys of Egypt” and “Images from Wiki Loves Africa 2016 in Egypt”. |
+| specialist | الأخصائي | https://commons.wikimedia.org/wiki/File:Learning_Together.jpg | https://upload.wikimedia.org/wikipedia/commons/0/0b/Learning_Together.jpg | CC BY-SA 4.0 — Loaizedan8 | **Egypt-verified:** source description says children with special needs gather around their teacher in “this Egyptian classroom”. |
+| teacher | معلمة | https://commons.wikimedia.org/wiki/File:Teaching_-_Egypt.jpg | https://upload.wikimedia.org/wikipedia/commons/8/85/Teaching_-_Egypt.jpg | CC BY-SA 4.0 — Karidad Ragueh | **Egypt-verified:** Commons categories include “Children of Egypt”, “Schools in Egypt”, “Women at work in Egypt”, and “Images from Wiki Loves Africa 2017 in Egypt”. |
+| parent | ولي أمر | https://commons.wikimedia.org/wiki/File:Mother_and_daughter_in_the_farm.jpg | https://upload.wikimedia.org/wikipedia/commons/3/37/Mother_and_daughter_in_the_farm.jpg | CC BY-SA 4.0 — Mona Hassan Abo-Abda | **Egypt-verified:** Commons categories include “Images from Wiki Loves Folklore 2020 in Egypt” and “People of Egypt in 2020”; Arabic description says a woman carries her daughter in the field. |
+| feel | أشعر | https://commons.wikimedia.org/wiki/File:Happiness_for_your_heart_and_your_life.jpg | https://upload.wikimedia.org/wikipedia/commons/7/77/Happiness_for_your_heart_and_your_life.jpg | CC BY-SA 4.0 — Abdo tahoon | **Egypt-verified:** source description states “This media has been taken in the country: Egypt”. |
+| want | أريد | https://www.pexels.com/photo/girl-having-fun-3662707/ | https://images.pexels.com/photos/3662707/pexels-photo-3662707.jpeg?auto=compress&cs=tinysrgb&w=600 | Pexels licence (free to use) — cottonbro studio | **Unverified:** real photograph of a child reaching up for a wooden toy airplane; no Egypt location evidence on the source page. Chosen for clarity of the reaching/wanting action. |
+| play | ألعب | https://commons.wikimedia.org/wiki/File:Boys_playing_street_football_in_Egypt.jpg | https://upload.wikimedia.org/wikipedia/commons/1/13/Boys_playing_street_football_in_Egypt.jpg | CC BY-SA 4.0 — Mohamed Hozyen Ahmed | **Egypt-verified:** source description locates the street football at Al-Mu'izz Street by Al-Hakim Mosque, with camera coordinates 30.054859, 31.263158 (Cairo). |
+| need | أحتاج | https://commons.wikimedia.org/wiki/File:School_child_drinking_water.jpg | https://upload.wikimedia.org/wikipedia/commons/8/8b/School_child_drinking_water.jpg | CC BY-SA 4.0 — Cecil Dzwowa | **Not Egypt / unverified for Egypt:** real photograph of a school child at a water tap; Commons category is “Boys of Zimbabwe”, so it must not be presented as photographed in Egypt. Chosen for clarity of the water need. |
+| help | مساعدة | https://www.pexels.com/photo/father-and-child-s-hands-together-1250452/ | https://images.pexels.com/photos/1250452/pexels-photo-1250452.jpeg?auto=compress&cs=tinysrgb&w=800 | Pexels licence (free to use) — Juan Pablo Serrano | **Unverified:** real photograph of a child's hand resting on an adult's open hand; no Egypt location evidence on the source page. Chosen for clarity of help/support. |
+| day | يومي | https://commons.wikimedia.org/wiki/File:Luxor_-_Nile_Sunrise2.jpg | https://upload.wikimedia.org/wikipedia/commons/1/10/Luxor_-_Nile_Sunrise2.jpg | CC BY 2.0 — Kyle Taylor | **Egypt-verified:** title and source description identify Luxor; photograph shows feluccas on the Nile at sunrise. |
+
+Summary: 7 Egypt-verified (child, specialist, teacher, parent, feel, play, day); 3 not Egypt-verified (want and help: origin unverified; need: categorised as Zimbabwe).
+
+
+# Group B real-photo provenance — «تفاهم»
+
+All 10 are real photographs (no AI/cartoon/emoji/watermark), downloaded from Wikimedia Commons, square-cropped and resized to 600×600 JPG. Rejected after visual contact-sheet inspection: busy Cairo clothes-market and Luxor hats (clothes unclear), sugarcane machine/man with no juice visible, Nesquik tin interior/powder close-ups (no label).
+
+## food — الطعام
+- File: `food.jpg` (600×600)
+- Source page: https://commons.wikimedia.org/wiki/File:%D9%88%D8%AC%D8%A8%D8%A9_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9_%D8%A8%D8%B3%D9%8A%D8%B7%D8%A9.JPG
+- Image URL: https://upload.wikimedia.org/wikipedia/commons/a/a9/%D9%88%D8%AC%D8%A8%D8%A9_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9_%D8%A8%D8%B3%D9%8A%D8%B7%D8%A9.JPG
+- License/attribution: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Mohamad Radwan
+- Egypt evidence: Egypt-evidenced: source title «وجبة مصرية بسيطة» (simple Egyptian meal); Commons category: Cuisine of Egypt.
+
+## drink — الشراب
+- File: `drink.jpg` (600×600)
+- Source page: https://commons.wikimedia.org/wiki/File:Karkad%C3%A8.jpg
+- Image URL: https://upload.wikimedia.org/wikipedia/commons/6/6a/Karkad%C3%A8.jpg
+- License/attribution: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — yoruno
+- Egypt evidence: Egypt-linked, photo location UNVERIFIED: karkade (hibiscus) glass; Commons categories: Karkadeh, Products of Egypt. No location/coords on source page.
+
+## clothes — الملابس
+- File: `clothes.jpg` (600×600)
+- Source page: https://commons.wikimedia.org/wiki/File:Men_Shopping_for_Clothing_Accessories.jpg
+- Image URL: https://upload.wikimedia.org/wikipedia/commons/8/8a/Men_Shopping_for_Clothing_Accessories.jpg
+- License/attribution: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — epSos .de
+- Egypt evidence: Egypt-evidenced: Commons categories Shops in Egypt / Men of Egypt; description places the clothing shop/designer in Egypt. Cropped to the folded-clothes shelves.
+
+## taameya — طعمية
+- File: `taameya.jpg` (600×600)
+- Source page: https://commons.wikimedia.org/wiki/File:Egypt_falafel.jpg
+- Image URL: https://upload.wikimedia.org/wikipedia/commons/1/19/Egypt_falafel.jpg
+- License/attribution: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Mohammed khaleefa
+- Egypt evidence: Egypt-evidenced: description 'famous Egyptian falafel'; Commons category: Falafel of Egypt.
+
+## foul — فول
+- File: `foul.jpg` (600×600)
+- Source page: https://commons.wikimedia.org/wiki/File:Foul_Mohamed_Ahmed_-_foul.jpg
+- Image URL: https://upload.wikimedia.org/wikipedia/commons/5/58/Foul_Mohamed_Ahmed_-_foul.jpg
+- License/attribution: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Marsupium
+- Egypt evidence: Egypt-verified: Foul Mohamed Ahmed; Commons category 2021 in Alexandria; camera coords 31.200114, 29.900625 (Alexandria).
+
+## bread — عيش بلدي
+- File: `bread.jpg` (600×600)
+- Source page: https://commons.wikimedia.org/wiki/File:Baladi_bread.JPG
+- Image URL: https://upload.wikimedia.org/wikipedia/commons/5/59/Baladi_bread.JPG
+- License/attribution: Public domain — Cairocamels B. Simpson
+- Egypt evidence: Egypt-evidenced: description 'local or baladi bread, Egypt'; Commons category: Breads of Egypt.
+
+## koshari — كشري
+- File: `koshari.jpg` (600×600)
+- Source page: https://commons.wikimedia.org/wiki/File:Koshari_tahrir.jpg
+- Image URL: https://upload.wikimedia.org/wikipedia/commons/0/07/Koshari_tahrir.jpg
+- License/attribution: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Flickr user: Furibond https://www.flickr.com/photos/furibond/
+- Egypt evidence: Egypt-verified: description 'Kushari served at Kushari Tahrir, Location: Cairo.'
+
+## water — ميه
+- File: `water.jpg` (600×600)
+- Source page: https://commons.wikimedia.org/wiki/File:Hands_pour_water_from_a_bottle_into_a_glass.jpg
+- Image URL: https://upload.wikimedia.org/wikipedia/commons/c/cd/Hands_pour_water_from_a_bottle_into_a_glass.jpg
+- License/attribution: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Nenad Stojković
+- Egypt evidence: Origin UNVERIFIED: real photo of water poured from bottle into glass; no location/coords on source page.
+
+## sugarcane — عصير قصب
+- File: `sugarcane.jpg` (600×600)
+- Source page: https://commons.wikimedia.org/wiki/File:Sugar_can_juice.jpg
+- Image URL: https://upload.wikimedia.org/wikipedia/commons/d/d0/Sugar_can_juice.jpg
+- License/attribution: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Khalid Mahmood
+- Egypt evidence: Egypt-evidenced: Commons category: Sugar cane juice industry in Egypt; bowl of cane juice amid cane stalks.
+
+## nesquik — نسكويك
+- File: `nesquik.jpg` (600×600)
+- Source page: https://commons.wikimedia.org/wiki/File:Nesquik_packaging_argentina.jpg
+- Image URL: https://upload.wikimedia.org/wikipedia/commons/9/9b/Nesquik_packaging_argentina.jpg
+- License/attribution: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Fernando Martello
+- Egypt evidence: Real Nesquik packaging, but NON-Egyptian: Argentine packaging (Spanish label), coords -34.552778, -58.487503. No honestly sourceable Egyptian Nesquik container found; label is clearly Nesquik, packaging origin differs.
+
+
+# Group C — real photograph provenance
+
+All files are real photographs (no AI, cartoon, emoji, or watermarked images), square-cropped/resized to 600×600 JPG and visually inspected on a contact sheet. “Egypt-verified” below means the source page/description itself gives Egyptian evidence; otherwise origin is honestly marked unverified (no Egypt evidence found), even when the subject is clear.
+
+| key | label | source page URL | image URL | license / attribution | Egypt evidence |
+|---|---|---|---|---|---|
+| milk | لبن | https://commons.wikimedia.org/wiki/File:A_cup_of_laban_rayeb.jpg | https://upload.wikimedia.org/wikipedia/commons/0/0d/A_cup_of_laban_rayeb.jpg | CC BY-SA 4.0 — Mint eggy93 | **Egypt-verified:** source description: “a glass cup of laban rayeb which is a fermented Egyptian milk” (لبن رايب specifically). |
+| tshirt | تيشيرت | https://www.rawpixel.com/image/3301357/free-photo-image-t-shirt-shirt-color-clothes-hanging | https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxODQzMDM4LXdpa2ltZWRpYS1pbWFnZS1rb3dwb3lmZy5qcGc.jpg | CC0 1.0 (via Openverse/Rawpixel) | Unverified — no Egypt evidence on source. Row of coloured T-shirts on hangers. |
+| pants | بنطلون | https://commons.wikimedia.org/wiki/File:Women%27s_Pair_of_Blue_Jeans_Worn_by_Grace_Strobel_-_DPLA_-_e94c33e652b48ea0513c90bc9b383e89_(page_1).jpg | https://upload.wikimedia.org/wikipedia/commons/6/6a/Women%27s_Pair_of_Blue_Jeans_Worn_by_Grace_Strobel_-_DPLA_-_e94c33e652b48ea0513c90bc9b383e89_%28page_1%29.jpg | Public domain — AG Jeans / DPLA | Unverified — no Egypt evidence; US DPLA museum item. Clear full pair of blue jeans. |
+| dress | فستان | https://commons.wikimedia.org/wiki/File:Little_girl,_smiling,_curls,_polka_dots,_spring_(23073554843).jpg | https://upload.wikimedia.org/wikipedia/commons/6/6f/Little_girl%2C_smiling%2C_curls%2C_polka_dots%2C_spring_%2823073554843%29.jpg | CC BY 2.0 — Tammy Anthony Baker | Unverified — no Egypt evidence (photographer listed as from Louisiana). Little girl in a clear polka-dot dress. |
+| shoes | جزمة | https://stocksnap.io/photo/sneakers-shoes-U20YIXFQBC | https://cdn.stocksnap.io/img-thumbs/960w/U20YIXFQBC.jpg | CC0 1.0 — Kristin Hardwick (via Openverse/StockSnap) | Unverified — no Egypt evidence on source. Clear pair of white sneakers. |
+| happy | مبسوط | https://commons.wikimedia.org/wiki/File:Childhood_joy_in_a_traditional_Egyptian_neighborhood.jpg | https://upload.wikimedia.org/wikipedia/commons/6/61/Childhood_joy_in_a_traditional_Egyptian_neighborhood.jpg | CC BY-SA 4.0 — Ahmed Ramadan Ead | **Egypt-verified:** source description says a young girl playing in Al-Darb al-Ahmar, in the historic heart of Cairo, Egypt. Smiling child. |
+| sad | زعلان | https://commons.wikimedia.org/wiki/File:Crying-girl.jpg | https://upload.wikimedia.org/wikipedia/commons/c/c0/Crying-girl.jpg | CC BY-SA 2.0 — Crimfants | Unverified — source only says “A toddler girl crying”; no location/Egypt evidence. Clear sad/crying child face. |
+| scared | خايف | https://www.pexels.com/photo/girl-in-black-top-looking-surprised-4681361/ | https://images.pexels.com/photos/4681361/pexels-photo-4681361.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Skyler Ewing | Unverified — no Egypt evidence on source. Child with hands on cheeks, wide eyes, frightened/surprised expression. |
+| tired | تعبان | https://www.pexels.com/photo/a-young-boy-yawning-8423860/ | https://images.pexels.com/photos/8423860/pexels-photo-8423860.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels Free license — Pavel Danilyuk | Unverified — no Egypt evidence on source. Young boy yawning at a desk, hand to mouth. |
+| pain | بيوجعني | https://commons.wikimedia.org/wiki/File:ChildwithHeadAche_2010.jpg | https://upload.wikimedia.org/wikipedia/commons/9/96/ChildwithHeadAche_2010.jpg | CC0 — mintchipdesigns | Unverified — source only says “Girl with a headache”; no location/Egypt evidence. Child holding forehead, eyes closed. |
+
+## Notes
+
+- Egypt-verified: milk, happy (2/10).
+- Origin unverified (real photo, clear subject, no Egypt evidence): tshirt, pants, dress, shoes, sad, scared, tired, pain (8/10).
+- Egypt-located candidates for dress/shoes (Alexandria museum girl, Alexandria shoe shop) were rejected on visual inspection because the subject was too small/distant to read clearly for a child; clarity was prioritised and the substitution is recorded honestly above.
