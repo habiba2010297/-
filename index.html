@@ -7,7 +7,7 @@
 </head>
 <body>
   <div id="sentence" style="display:none">
-    جملتي: <span id="sentenceStart">أنا عايز</span> <span id="sentenceWord"></span>
+    جملتي: <span id="sentenceStart">أنا عايز</span> <span id="sentenceWord"></span> <span id="sentenceEnd"></span>
     <button id="sentenceDelete" style="display:none" onclick="deleteWord()">×</button>
     <button id="sentenceSound" style="display:none" onclick="playSentence()">اسمع</button>
   </div>
@@ -75,20 +75,20 @@
   <h2>أشعر</h2>
   <button id="feelBackBtn">رجوع</button>
   <br>
-  <button onclick="playSound('happy')"><img src="real-happy.svg"><br>مبسوط</button>
-  <button onclick="playSound('sad')"><img src="real-sad.svg"><br>زعلان</button>
-  <button onclick="playSound('scared')"><img src="real-scared.svg"><br>خايف</button>
-  <button onclick="playSound('tired')"><img src="real-tired.svg"><br>تعبان</button>
+  <button onclick="chooseFeeling('أنا','مبسوط','','happy')"><img src="real-happy.svg"><br>مبسوط</button>
+  <button onclick="chooseFeeling('أنا','زعلان','','sad')"><img src="real-sad.svg"><br>زعلان</button>
+  <button onclick="chooseFeeling('أنا','خايف','','scared')"><img src="real-scared.svg"><br>خايف</button>
+  <button onclick="chooseFeeling('أنا','تعبان','','tired')"><img src="real-tired.svg"><br>تعبان</button>
  <button id="painBtn"><img src="real-pain.svg"><br>بيوجعني</button>
 </div>
   <div id="painPage" style="display:none">
   <h2>إيه اللي بيوجعك؟</h2>
   <button id="painBackBtn">رجوع</button>
   <br>
-  <button onclick="playSound('stomach')"><img src="real-stomach.svg"><br>بطني</button>
-  <button onclick="playSound('head')"><img src="real-head.svg"><br>راسي</button>
-  <button onclick="playSound('hand')"><img src="real-hand.svg"><br>إيدي</button>
-  <button onclick="playSound('leg')"><img src="real-leg.svg"><br>رجلي</button>
+  <button onclick="chooseFeeling('','بطني','بتوجعني','stomach')"><img src="real-stomach.svg"><br>بطني</button>
+  <button onclick="chooseFeeling('','راسي','بتوجعني','head')"><img src="real-head.svg"><br>راسي</button>
+  <button onclick="chooseFeeling('','إيدي','بتوجعني','hand')"><img src="real-hand.svg"><br>إيدي</button>
+  <button onclick="chooseFeeling('','رجلي','بتوجعني','leg')"><img src="real-leg.svg"><br>رجلي</button>
 </div>
   <script src="sounds.js?v=4"></script>
   <script>
@@ -101,6 +101,7 @@ document.getElementById("wantBtn").onclick = function() {
   document.getElementById("childPage").style.display = "none";
   document.getElementById("wantPage").style.display = "block";
   showSentence();
+  resetSentence("أنا عايز", "");
 };
    document.getElementById("foodBtn").onclick = function() {
   document.getElementById("wantPage").style.display = "none";
@@ -114,6 +115,7 @@ document.getElementById("foodBackBtn").onclick = function() {
     document.getElementById("startBtn").onclick = function() {
   document.getElementById("startPage").style.display = "none";
   document.getElementById("rolePage").style.display = "block";
+  hideSentence();
 };
     document.getElementById("wantBackBtn").onclick = function() {
   document.getElementById("wantPage").style.display = "none";
@@ -158,10 +160,30 @@ let lastSound = "";
 function chooseWord(word, sound) {
   document.getElementById("sentenceStart").innerText = "أنا عايز";
   document.getElementById("sentenceWord").innerText = word;
+  document.getElementById("sentenceEnd").innerText = "";
   document.getElementById("sentenceDelete").style.display = "inline";
   document.getElementById("sentenceSound").style.display = "inline";
   lastSound = sound;
   new Audio(sounds[sound]).play();
+}
+
+function chooseFeeling(start, word, end, sound) {
+  document.getElementById("sentenceStart").innerText = start;
+  document.getElementById("sentenceWord").innerText = word;
+  document.getElementById("sentenceEnd").innerText = end;
+  document.getElementById("sentenceDelete").style.display = "inline";
+  document.getElementById("sentenceSound").style.display = "inline";
+  lastSound = sound;
+  new Audio(sounds[sound]).play();
+}
+
+function resetSentence(start, end) {
+  document.getElementById("sentenceStart").innerText = start;
+  document.getElementById("sentenceWord").innerText = "";
+  document.getElementById("sentenceEnd").innerText = end;
+  document.getElementById("sentenceDelete").style.display = "none";
+  document.getElementById("sentenceSound").style.display = "none";
+  lastSound = "";
 }
 
 function deleteWord() {
@@ -179,25 +201,28 @@ function playSentence() {
     document.getElementById("feelBtn").onclick = function() {
   document.getElementById("childPage").style.display = "none";
   document.getElementById("feelPage").style.display = "block";
-  hideSentence();
+  showSentence();
+  resetSentence("أنا", "");
 };
 
 document.getElementById("feelBackBtn").onclick = function() {
   document.getElementById("feelPage").style.display = "none";
   document.getElementById("childPage").style.display = "block";
+  hideSentence();
 };
     document.getElementById("painBtn").onclick = function() {
   document.getElementById("feelPage").style.display = "none";
   document.getElementById("painPage").style.display = "block";
+  showSentence();
+  resetSentence("", "بتوجعني");
 };
 
 document.getElementById("painBackBtn").onclick = function() {
   document.getElementById("painPage").style.display = "none";
   document.getElementById("feelPage").style.display = "block";
+  showSentence();
+  resetSentence("أنا", "");
 };
-function playSound(sound) {
-  new Audio(sounds[sound]).play();
-}
 </script>
 </body>
 </html>
