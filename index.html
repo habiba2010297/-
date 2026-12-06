@@ -66,10 +66,10 @@
   <h2>الملابس</h2>
   <button id="clothesBackBtn">رجوع</button>
   <br>
-  <button onclick="chooseWord('تيشيرت','tshirt')"><img src="real-tshirt.svg"><br>تيشيرت</button>
-  <button onclick="chooseWord('بنطلون','pants')"><img src="real-pants.svg"><br>بنطلون</button>
-  <button onclick="chooseWord('فستان','dress')"><img src="real-dress.svg"><br>فستان</button>
-  <button onclick="chooseWord('جزمة','shoes')"><img src="real-shoes.svg"><br>جزمة</button>
+  <button onclick="chooseFeeling('أنا عايز ألبس','تيشيرت','','tshirt')"><img src="real-tshirt.svg"><br>تيشيرت</button>
+  <button onclick="chooseFeeling('أنا عايز ألبس','بنطلون','','pants')"><img src="real-pants.svg"><br>بنطلون</button>
+  <button onclick="chooseFeeling('أنا عايزة ألبس','فستان','','dress')"><img src="real-dress.svg"><br>فستان</button>
+  <button onclick="chooseFeeling('أنا عايز ألبس','جزمة','','shoes')"><img src="real-shoes.svg"><br>جزمة</button>
 </div>
   <div id="feelPage" style="display:none">
   <h2>أشعر</h2>
@@ -167,11 +167,13 @@ document.getElementById("drinkBackBtn").onclick = function() {
 document.getElementById("clothesBtn").onclick = function() {
   document.getElementById("wantPage").style.display = "none";
   document.getElementById("clothesPage").style.display = "block";
+  resetSentence("أنا عايز ألبس", "");
 };
 
 document.getElementById("clothesBackBtn").onclick = function() {
   document.getElementById("clothesPage").style.display = "none";
   document.getElementById("wantPage").style.display = "block";
+  resetSentence("أنا عايز", "");
 };
 
 function showSentence() {
