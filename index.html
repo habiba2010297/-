@@ -32,7 +32,10 @@
  <button id="playBtn"><img src="real-play.svg"><br>ألعب</button>
     <button id="needBtn"><img src="real-need.svg"><br>أحتاج</button>
     <button id="helpBtn"><img src="real-help.svg"><br>مساعدة</button>
-  <button><img src="real-day.svg"><br>يومي</button>
+  <button id="learnBtn"><img src="real-learn.svg"><br>أتعلم</button>
+  <br>
+  <button onclick="chooseFeeling('','لأ','','no')"><img src="real-no.svg"><br>لأ</button>
+  <button onclick="chooseFeeling('','مش عاجبني','','dislike')"><img src="real-dislike.svg"><br>مش عاجبني</button>
 </div>
 <div id="wantPage" style="display:none">
   <h2>أريد</h2>
@@ -48,10 +51,46 @@
   <h2>الطعام</h2>
   <button id="foodBackBtn">رجوع</button>
   <br>
+  <button id="ourFoodBtn"><img src="real-food.svg"><br>أكلاتنا</button>
+  <button id="fruitBtn"><img src="real-fruit.svg"><br>الفاكهة</button>
+  <button id="vegetablesBtn"><img src="real-vegetables.svg"><br>الخضار</button>
+  <button id="supermarketBtn"><img src="real-supermarket.svg"><br>السوبر ماركت</button>
+</div>
+<div id="ourFoodPage" style="display:none">
+  <h2>أكلاتنا</h2>
+  <button id="ourFoodBackBtn">رجوع</button>
+  <br>
   <button onclick="chooseWord('طعمية','taameya')"><img src="real-taameya.svg"><br>طعمية</button>
   <button onclick="chooseWord('فول','foul')"><img src="real-foul.svg"><br>فول</button>
   <button onclick="chooseWord('عيش بلدي','bread')"><img src="real-bread.svg"><br>عيش بلدي</button>
   <button onclick="chooseWord('كشري','koshari')"><img src="real-koshari.svg"><br>كشري</button>
+</div>
+<div id="fruitPage" style="display:none">
+  <h2>الفاكهة</h2>
+  <button id="fruitBackBtn">رجوع</button>
+  <br>
+  <button onclick="chooseFeeling('أنا عايز آكل','موز','','banana')"><img src="real-banana.svg"><br>موز</button>
+  <button onclick="chooseFeeling('أنا عايز آكل','تفاح','','apple')"><img src="real-apple.svg"><br>تفاح</button>
+  <button onclick="chooseFeeling('أنا عايز آكل','برتقال','','orange')"><img src="real-orange.svg"><br>برتقال</button>
+  <button onclick="chooseFeeling('أنا عايز آكل','عنب','','grapes')"><img src="real-grapes.svg"><br>عنب</button>
+</div>
+<div id="vegetablesPage" style="display:none">
+  <h2>الخضار</h2>
+  <button id="vegetablesBackBtn">رجوع</button>
+  <br>
+  <button onclick="chooseFeeling('أنا عايز آكل','خيار','','cucumber')"><img src="real-cucumber.svg"><br>خيار</button>
+  <button onclick="chooseFeeling('أنا عايز آكل','طماطم','','tomato')"><img src="real-tomato.svg"><br>طماطم</button>
+  <button onclick="chooseFeeling('أنا عايز آكل','جزر','','carrot')"><img src="real-carrot.svg"><br>جزر</button>
+  <button onclick="chooseFeeling('أنا عايز آكل','بطاطس','','potato')"><img src="real-potato.svg"><br>بطاطس</button>
+</div>
+<div id="supermarketPage" style="display:none">
+  <h2>السوبر ماركت</h2>
+  <button id="supermarketBackBtn">رجوع</button>
+  <br>
+  <button onclick="chooseFeeling('أنا عايز آكل','شيبسي','','chips')"><img src="real-chips.svg"><br>شيبسي</button>
+  <button onclick="chooseFeeling('أنا عايز آكل','شوكولاتة','','chocolate')"><img src="real-chocolate.svg"><br>شوكولاتة</button>
+  <button onclick="chooseFeeling('أنا عايز آكل','بسكوت','','biscuit')"><img src="real-biscuit.svg"><br>بسكوت</button>
+  <button onclick="chooseFeeling('أنا عايز آكل','جبنة رومي','','romyCheese')"><img src="real-romy-cheese.svg"><br>جبنة رومي</button>
 </div>
   <div id="drinkPage" style="display:none">
   <h2>الشراب</h2>
@@ -117,7 +156,32 @@
   <button onclick="chooseFeeling('','تعال هنا','','come')"><img src="real-come.svg"><br>تعال</button>
   <button onclick="chooseFeeling('','استنى شوية','','wait')"><img src="real-wait.svg"><br>استنى</button>
 </div>
-  <script src="sounds.js?v=16"></script>
+  <div id="learnPage" style="display:none">
+  <h2>أتعلم</h2>
+  <button id="learnBackBtn">رجوع</button>
+  <br>
+  <button id="animalsBtn"><img src="real-animals.svg"><br>الحيوانات</button>
+  <button id="socialBtn"><img src="real-social.svg"><br>أسئلة اجتماعية</button>
+</div>
+<div id="animalsPage" style="display:none">
+  <h2>الحيوانات</h2>
+  <button id="animalsBackBtn">رجوع</button>
+  <br>
+  <button onclick="chooseFeeling('دي','قطة','','cat')"><img src="real-cat.svg"><br>قطة</button>
+  <button onclick="chooseFeeling('ده','كلب','','dog')"><img src="real-dog.svg"><br>كلب</button>
+  <button onclick="chooseFeeling('دي','عصفورة','','bird')"><img src="real-bird.svg"><br>عصفورة</button>
+  <button onclick="chooseFeeling('دي','سمكة','','fish')"><img src="real-fish.svg"><br>سمكة</button>
+</div>
+<div id="socialPage" style="display:none">
+  <h2>أسئلة اجتماعية</h2>
+  <button id="socialBackBtn">رجوع</button>
+  <br>
+  <button onclick="chooseFeeling('','اسمك إيه؟','','yourName')"><img src="real-your-name.svg"><br>اسمك إيه؟</button>
+  <button onclick="chooseFeeling('','عامل إيه؟','','howAreYou')"><img src="real-how-are-you.svg"><br>عامل إيه؟</button>
+  <button onclick="chooseFeeling('','صباح الخير','','goodMorning')"><img src="real-good-morning.svg"><br>صباح الخير</button>
+  <button onclick="chooseFeeling('','شكرًا','','thankYou')"><img src="real-thank-you.svg"><br>شكرًا</button>
+</div>
+  <script src="sounds.js?v=17"></script>
   <script>
 document.getElementById("childBtn").onclick = function() {
   document.getElementById("rolePage").style.display = "none";
@@ -187,23 +251,29 @@ function hideSentence() {
 let lastSound = "";
 
 function chooseWord(word, sound) {
+  showSentence();
   document.getElementById("sentenceStart").innerText = "أنا عايز";
   document.getElementById("sentenceWord").innerText = word;
   document.getElementById("sentenceEnd").innerText = "";
   document.getElementById("sentenceDelete").style.display = "inline";
   document.getElementById("sentenceSound").style.display = "inline";
   lastSound = sound;
-  new Audio(sounds[sound]).play();
+  if (sounds[sound]) {
+    new Audio(sounds[sound]).play();
+  }
 }
 
 function chooseFeeling(start, word, end, sound) {
+  showSentence();
   document.getElementById("sentenceStart").innerText = start;
   document.getElementById("sentenceWord").innerText = word;
   document.getElementById("sentenceEnd").innerText = end;
   document.getElementById("sentenceDelete").style.display = "inline";
   document.getElementById("sentenceSound").style.display = "inline";
   lastSound = sound;
-  new Audio(sounds[sound]).play();
+  if (sounds[sound]) {
+    new Audio(sounds[sound]).play();
+  }
 }
 
 function resetSentence(start, end) {
@@ -223,7 +293,7 @@ function deleteWord() {
 }
 
 function playSentence() {
-  if (lastSound != "") {
+  if (lastSound != "" && sounds[lastSound]) {
     new Audio(sounds[lastSound]).play();
   }
 }
@@ -285,6 +355,90 @@ document.getElementById("helpBackBtn").onclick = function() {
   document.getElementById("helpPage").style.display = "none";
   document.getElementById("childPage").style.display = "block";
   hideSentence();
+};
+
+document.getElementById("ourFoodBtn").onclick = function() {
+  document.getElementById("foodPage").style.display = "none";
+  document.getElementById("ourFoodPage").style.display = "block";
+  showSentence();
+  resetSentence("أنا عايز", "");
+};
+document.getElementById("ourFoodBackBtn").onclick = function() {
+  document.getElementById("ourFoodPage").style.display = "none";
+  document.getElementById("foodPage").style.display = "block";
+  showSentence();
+  resetSentence("أنا عايز", "");
+};
+document.getElementById("fruitBtn").onclick = function() {
+  document.getElementById("foodPage").style.display = "none";
+  document.getElementById("fruitPage").style.display = "block";
+  showSentence();
+  resetSentence("أنا عايز آكل", "");
+};
+document.getElementById("fruitBackBtn").onclick = function() {
+  document.getElementById("fruitPage").style.display = "none";
+  document.getElementById("foodPage").style.display = "block";
+  showSentence();
+  resetSentence("أنا عايز", "");
+};
+document.getElementById("vegetablesBtn").onclick = function() {
+  document.getElementById("foodPage").style.display = "none";
+  document.getElementById("vegetablesPage").style.display = "block";
+  showSentence();
+  resetSentence("أنا عايز آكل", "");
+};
+document.getElementById("vegetablesBackBtn").onclick = function() {
+  document.getElementById("vegetablesPage").style.display = "none";
+  document.getElementById("foodPage").style.display = "block";
+  showSentence();
+  resetSentence("أنا عايز", "");
+};
+document.getElementById("supermarketBtn").onclick = function() {
+  document.getElementById("foodPage").style.display = "none";
+  document.getElementById("supermarketPage").style.display = "block";
+  showSentence();
+  resetSentence("أنا عايز آكل", "");
+};
+document.getElementById("supermarketBackBtn").onclick = function() {
+  document.getElementById("supermarketPage").style.display = "none";
+  document.getElementById("foodPage").style.display = "block";
+  showSentence();
+  resetSentence("أنا عايز", "");
+};
+document.getElementById("learnBtn").onclick = function() {
+  document.getElementById("childPage").style.display = "none";
+  document.getElementById("learnPage").style.display = "block";
+  showSentence();
+  resetSentence("", "");
+};
+document.getElementById("learnBackBtn").onclick = function() {
+  document.getElementById("learnPage").style.display = "none";
+  document.getElementById("childPage").style.display = "block";
+  hideSentence();
+};
+document.getElementById("animalsBtn").onclick = function() {
+  document.getElementById("learnPage").style.display = "none";
+  document.getElementById("animalsPage").style.display = "block";
+  showSentence();
+  resetSentence("", "");
+};
+document.getElementById("animalsBackBtn").onclick = function() {
+  document.getElementById("animalsPage").style.display = "none";
+  document.getElementById("learnPage").style.display = "block";
+  showSentence();
+  resetSentence("", "");
+};
+document.getElementById("socialBtn").onclick = function() {
+  document.getElementById("learnPage").style.display = "none";
+  document.getElementById("socialPage").style.display = "block";
+  showSentence();
+  resetSentence("", "");
+};
+document.getElementById("socialBackBtn").onclick = function() {
+  document.getElementById("socialPage").style.display = "none";
+  document.getElementById("learnPage").style.display = "block";
+  showSentence();
+  resetSentence("", "");
 };
 </script>
 </body>
