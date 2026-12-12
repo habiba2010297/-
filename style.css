@@ -4,7 +4,7 @@ body {
   background-color: #fff8e7;
   max-width: 450px;
   margin: auto;
-  padding-top: 185px;
+  padding-top: 220px;
 }
 
 button {
@@ -82,7 +82,7 @@ img {
 }
 
 #sendBtn img {
-  width: 64px;
-  height: 64px;
+  width: 96px;
+  height: 96px;
   margin: auto;
 }
