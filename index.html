@@ -2,15 +2,16 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>تفاهم</title>
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
   <div id="sentence" style="display:none">
     جملتي: <span id="sentenceStart">أنا عايز</span> <span id="sentenceWord"></span> <span id="sentenceEnd"></span>
-    <button id="sentenceDelete" style="display:none" onclick="deleteWord()">×</button>
     <button id="sentenceSound" style="display:none" onclick="playSentence()">اسمع</button>
     <button id="sendBtn" style="display:none" onclick="sendRequest()"><img src="real-send.svg"><br>ابعتها</button>
+    <button id="sentenceDelete" style="display:none" onclick="deleteWord()">×</button>
   </div>
   <div id="startPage">
   <h1>تفاهم</h1>
@@ -286,6 +287,16 @@ function hideSentence() {
 }
 
 let lastSound = "";
+let player = new Audio();
+
+function playSound(sound) {
+  if (sounds[sound]) {
+    player.pause();
+    player.currentTime = 0;
+    player.src = sounds[sound];
+    player.play();
+  }
+}
 
 function chooseWord(word, sound) {
   showSentence();
@@ -296,9 +307,7 @@ function chooseWord(word, sound) {
   document.getElementById("sentenceSound").style.display = "inline";
   document.getElementById("sendBtn").style.display = "inline";
   lastSound = sound;
-  if (sounds[sound]) {
-    new Audio(sounds[sound]).play();
-  }
+  playSound(sound);
 }
 
 function chooseFeeling(start, word, end, sound) {
@@ -310,9 +319,7 @@ function chooseFeeling(start, word, end, sound) {
   document.getElementById("sentenceSound").style.display = "inline";
   document.getElementById("sendBtn").style.display = "inline";
   lastSound = sound;
-  if (sounds[sound]) {
-    new Audio(sounds[sound]).play();
-  }
+  playSound(sound);
 }
 
 function resetSentence(start, end) {
@@ -334,8 +341,8 @@ function deleteWord() {
 }
 
 function playSentence() {
-  if (lastSound != "" && sounds[lastSound]) {
-    new Audio(sounds[lastSound]).play();
+  if (lastSound != "") {
+    playSound(lastSound);
   }
 }
     document.getElementById("feelBtn").onclick = function() {

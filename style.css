@@ -86,3 +86,8 @@ img {
   height: 96px;
   margin: auto;
 }
+
+#sentenceDelete {
+  margin-right: 40px;
+  vertical-align: middle;
+}
