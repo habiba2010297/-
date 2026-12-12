@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <title>تفاهم</title>
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
   <div id="sentence" style="display:none">
     جملتي: <span id="sentenceStart">أنا عايز</span> <span id="sentenceWord"></span> <span id="sentenceEnd"></span>
     <button id="sentenceDelete" style="display:none" onclick="deleteWord()">×</button>
     <button id="sentenceSound" style="display:none" onclick="playSentence()">اسمع</button>
+    <button id="sendBtn" style="display:none" onclick="sendRequest()">ابعتها</button>
   </div>
   <div id="startPage">
   <h1>تفاهم</h1>
@@ -22,6 +23,8 @@
 <button><img src="real-specialist.svg"><br>الأخصائي</button>
 <button><img src="real-teacher.svg"><br>معلمة</button>
 <button><img src="real-parent.svg"><br>ولي أمر</button>
+<br>
+<button id="logBtn">سجل الطلبات</button>
     </div>
   <div id="childPage" style="display:none">
   <h2>أهلاً بيك</h2>
@@ -181,6 +184,40 @@
   <button onclick="chooseFeeling('','صباح الخير','','goodMorning')"><img src="real-good-morning.svg"><br>صباح الخير</button>
   <button onclick="chooseFeeling('','شكرًا','','thankYou')"><img src="real-thank-you.svg"><br>شكرًا</button>
 </div>
+<div id="handoffPage" style="display:none">
+  <h2>ادي الجهاز للشريك</h2>
+  <p>مين الشريك؟</p>
+  <button onclick="choosePartner('معلمة')">معلمة</button>
+  <button onclick="choosePartner('ماما')">ماما</button>
+  <button onclick="choosePartner('أخصائية')">أخصائية</button>
+  <p>وضع الجلسة</p>
+  <button onclick="chooseMode('مستقل')">مستقل</button>
+  <button onclick="chooseMode('بتلقين')">بتلقين</button>
+  <p id="partnerChoice">الشريك: معلمة - مستقل</p>
+  <button id="receiveBtn" onclick="receiveRequest()">استلمت</button>
+</div>
+<div id="partnerPage" style="display:none">
+  <h2>طلب جديد</h2>
+  <p id="partnerSentence"></p>
+  <button onclick="playSentence()">اسمع الطلب</button>
+  <br>
+  <button id="doneBtn" onclick="answerDone()">تم</button>
+  <button id="laterBtn" onclick="answerLater()">مش دلوقتي</button>
+</div>
+<div id="confirmPage" style="display:none">
+  <p id="bigCheck">✓</p>
+  <h2>تمام</h2>
+  <button onclick="backToChild()">ارجع للطفل</button>
+</div>
+<div id="laterPage" style="display:none">
+  <h2>مش دلوقتي… قولها تاني بعد شوية</h2>
+  <button onclick="backToChildLater()">ارجع للطفل</button>
+</div>
+<div id="logPage" style="display:none">
+  <h2>سجل الطلبات</h2>
+  <button id="logBackBtn">رجوع</button>
+  <div id="logList"></div>
+</div>
   <script src="sounds.js?v=18"></script>
   <script>
 document.getElementById("childBtn").onclick = function() {
@@ -257,6 +294,7 @@ function chooseWord(word, sound) {
   document.getElementById("sentenceEnd").innerText = "";
   document.getElementById("sentenceDelete").style.display = "inline";
   document.getElementById("sentenceSound").style.display = "inline";
+  document.getElementById("sendBtn").style.display = "inline";
   lastSound = sound;
   if (sounds[sound]) {
     new Audio(sounds[sound]).play();
@@ -270,6 +308,7 @@ function chooseFeeling(start, word, end, sound) {
   document.getElementById("sentenceEnd").innerText = end;
   document.getElementById("sentenceDelete").style.display = "inline";
   document.getElementById("sentenceSound").style.display = "inline";
+  document.getElementById("sendBtn").style.display = "inline";
   lastSound = sound;
   if (sounds[sound]) {
     new Audio(sounds[sound]).play();
@@ -282,6 +321,7 @@ function resetSentence(start, end) {
   document.getElementById("sentenceEnd").innerText = end;
   document.getElementById("sentenceDelete").style.display = "none";
   document.getElementById("sentenceSound").style.display = "none";
+  document.getElementById("sendBtn").style.display = "none";
   lastSound = "";
 }
 
@@ -289,6 +329,7 @@ function deleteWord() {
   document.getElementById("sentenceWord").innerText = "";
   document.getElementById("sentenceDelete").style.display = "none";
   document.getElementById("sentenceSound").style.display = "none";
+  document.getElementById("sendBtn").style.display = "none";
   lastSound = "";
 }
 
@@ -439,6 +480,113 @@ document.getElementById("socialBackBtn").onclick = function() {
   document.getElementById("learnPage").style.display = "block";
   showSentence();
   resetSentence("", "");
+};
+
+let requestSentence = "";
+let requestTime = "";
+let partnerName = "معلمة";
+let sessionMode = "مستقل";
+let receiveTime = "";
+
+function hideAllPages() {
+  let pages = ["startPage","rolePage","childPage","wantPage","foodPage","ourFoodPage","fruitPage","vegetablesPage","supermarketPage","drinkPage","clothesPage","feelPage","painPage","playPage","needPage","helpPage","learnPage","animalsPage","socialPage","handoffPage","partnerPage","confirmPage","laterPage","logPage"];
+  for (let i = 0; i < pages.length; i++) {
+    document.getElementById(pages[i]).style.display = "none";
+  }
+}
+
+function sendRequest() {
+  requestSentence = document.getElementById("sentenceStart").innerText + " " + document.getElementById("sentenceWord").innerText + " " + document.getElementById("sentenceEnd").innerText;
+  requestTime = new Date().toLocaleString("ar-EG");
+  hideAllPages();
+  hideSentence();
+  document.getElementById("handoffPage").style.display = "block";
+}
+
+function choosePartner(name) {
+  partnerName = name;
+  document.getElementById("partnerChoice").innerText = "الشريك: " + partnerName + " - " + sessionMode;
+}
+
+function chooseMode(mode) {
+  sessionMode = mode;
+  document.getElementById("partnerChoice").innerText = "الشريك: " + partnerName + " - " + sessionMode;
+}
+
+function receiveRequest() {
+  receiveTime = new Date().toLocaleString("ar-EG");
+  hideAllPages();
+  document.getElementById("partnerPage").style.display = "block";
+  document.getElementById("partnerSentence").innerText = requestSentence;
+  playSentence();
+}
+
+function saveLog(response) {
+  let entry = {
+    requestTime: requestTime,
+    sentence: requestSentence,
+    partner: partnerName,
+    receiveTime: receiveTime,
+    response: response,
+    responseTime: new Date().toLocaleString("ar-EG"),
+    mode: sessionMode
+  };
+  let log = JSON.parse(localStorage.getItem("tafahomLog") || "[]");
+  log.unshift(entry);
+  localStorage.setItem("tafahomLog", JSON.stringify(log));
+}
+
+function answerDone() {
+  saveLog("تم");
+  hideAllPages();
+  hideSentence();
+  document.getElementById("confirmPage").style.display = "block";
+}
+
+function answerLater() {
+  saveLog("مش دلوقتي");
+  hideAllPages();
+  hideSentence();
+  document.getElementById("laterPage").style.display = "block";
+}
+
+function backToChild() {
+  hideAllPages();
+  document.getElementById("childPage").style.display = "block";
+  hideSentence();
+  resetSentence("", "");
+}
+
+function backToChildLater() {
+  hideAllPages();
+  document.getElementById("childPage").style.display = "block";
+  showSentence();
+  document.getElementById("sendBtn").style.display = "inline";
+}
+
+function showLog() {
+  let log = JSON.parse(localStorage.getItem("tafahomLog") || "[]");
+  let text = "";
+  if (log.length == 0) {
+    text = "<p>لسه مفيش طلبات</p>";
+  }
+  for (let i = 0; i < log.length; i++) {
+    text = text + "<p>" + log[i].sentence + "<br>الشريك: " + log[i].partner + " - الرد: " + log[i].response + " - " + log[i].mode + "<br>وقت الطلب: " + log[i].requestTime + "<br>وقت الاستلام: " + log[i].receiveTime + "<br>وقت الرد: " + log[i].responseTime + "</p><hr>";
+  }
+  document.getElementById("logList").innerHTML = text;
+}
+
+document.getElementById("logBtn").onclick = function() {
+  hideAllPages();
+  hideSentence();
+  document.getElementById("logPage").style.display = "block";
+  showLog();
+};
+
+document.getElementById("logBackBtn").onclick = function() {
+  hideAllPages();
+  document.getElementById("rolePage").style.display = "block";
+  hideSentence();
 };
 </script>
 </body>

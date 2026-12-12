@@ -49,3 +49,27 @@ img {
   border: 2px solid #e5d9bd;
   border-radius: 12px;
 }
+
+#partnerSentence {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+#doneBtn {
+  background-color: #7fb069;
+  color: white;
+  font-size: 28px;
+  padding: 20px;
+}
+
+#laterBtn {
+  background-color: #d9c7a7;
+  font-size: 28px;
+  padding: 20px;
+}
+
+#bigCheck {
+  font-size: 120px;
+  color: #7fb069;
+  margin: 10px;
+}
