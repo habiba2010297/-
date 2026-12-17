@@ -21,7 +21,7 @@
   <div id="rolePage" style="display:none">
   <h2>من يستخدم التطبيق؟</h2>
 <button id="childBtn"><img src="real-child.svg"><br>الطفل</button>
-<button><img src="real-specialist.svg"><br>الأخصائي</button>
+<button id="specialistBtn"><img src="real-specialist.svg"><br>الأخصائي</button>
 <button><img src="real-teacher.svg"><br>معلمة</button>
 <button><img src="real-parent.svg"><br>ولي أمر</button>
 <br>
@@ -218,6 +218,22 @@
   <h2>سجل الطلبات</h2>
   <button id="logBackBtn">رجوع</button>
   <div id="logList"></div>
+</div>
+<div id="specialistPage" style="display:none">
+  <h2>متابعة الأخصائي</h2>
+  <button id="specialistBackBtn">رجوع</button>
+  <h3>هدف الطفل</h3>
+  <p id="goalText">لسه مفيش هدف مكتوب</p>
+  <input id="goalInput" type="text" placeholder="اكتب الهدف هنا" style="font-size:18px;padding:10px;width:80%">
+  <br>
+  <button onclick="saveGoal()">احفظ الهدف</button>
+  <button onclick="clearGoal()">امسح الهدف</button>
+  <h3>إحصائيات الطلبات</h3>
+  <div id="specialistStats"></div>
+  <h3>أكتر جمل اتطلبت</h3>
+  <div id="topSentences"></div>
+  <h3>آخر الطلبات</h3>
+  <div id="recentRequests"></div>
 </div>
   <script src="sounds.js?v=18"></script>
   <script>
@@ -496,7 +512,7 @@ let sessionMode = "مستقل";
 let receiveTime = "";
 
 function hideAllPages() {
-  let pages = ["startPage","rolePage","childPage","wantPage","foodPage","ourFoodPage","fruitPage","vegetablesPage","supermarketPage","drinkPage","clothesPage","feelPage","painPage","playPage","needPage","helpPage","learnPage","animalsPage","socialPage","handoffPage","partnerPage","confirmPage","laterPage","logPage"];
+  let pages = ["startPage","rolePage","childPage","wantPage","foodPage","ourFoodPage","fruitPage","vegetablesPage","supermarketPage","drinkPage","clothesPage","feelPage","painPage","playPage","needPage","helpPage","learnPage","animalsPage","socialPage","handoffPage","partnerPage","confirmPage","laterPage","logPage","specialistPage"];
   for (let i = 0; i < pages.length; i++) {
     document.getElementById(pages[i]).style.display = "none";
   }
@@ -591,6 +607,101 @@ document.getElementById("logBtn").onclick = function() {
 };
 
 document.getElementById("logBackBtn").onclick = function() {
+  hideAllPages();
+  document.getElementById("rolePage").style.display = "block";
+  hideSentence();
+};
+
+function showSpecialist() {
+  let log = JSON.parse(localStorage.getItem("tafahomLog") || "[]");
+  let goal = localStorage.getItem("tafahomGoal") || "";
+  if (goal == "") {
+    document.getElementById("goalText").innerText = "لسه مفيش هدف مكتوب";
+  } else {
+    document.getElementById("goalText").innerText = goal;
+  }
+  document.getElementById("goalInput").value = goal;
+
+  if (log.length == 0) {
+    document.getElementById("specialistStats").innerHTML = "<p>لسه مفيش طلبات، أول ما الطفل يبعت طلب هيظهر هنا</p>";
+    document.getElementById("topSentences").innerHTML = "";
+    document.getElementById("recentRequests").innerHTML = "";
+    return;
+  }
+
+  let independent = 0;
+  let prompted = 0;
+  let doneCount = 0;
+  let laterCount = 0;
+  let counts = {};
+  for (let i = 0; i < log.length; i++) {
+    if (log[i].mode == "مستقل") {
+      independent = independent + 1;
+    }
+    if (log[i].mode == "بتلقين") {
+      prompted = prompted + 1;
+    }
+    if (log[i].response == "تم") {
+      doneCount = doneCount + 1;
+    }
+    if (log[i].response == "مش دلوقتي") {
+      laterCount = laterCount + 1;
+    }
+    let sentence = log[i].sentence.trim();
+    if (counts[sentence]) {
+      counts[sentence] = counts[sentence] + 1;
+    } else {
+      counts[sentence] = 1;
+    }
+  }
+
+  document.getElementById("specialistStats").innerHTML =
+    "<p>عدد الطلبات كلها: " + log.length + "</p>" +
+    "<p>طلبات مستقلة: " + independent + " - طلبات بتلقين: " + prompted + "</p>" +
+    "<p>اتنفذت (تم): " + doneCount + " - اتأجلت (مش دلوقتي): " + laterCount + "</p>";
+
+  let sentences = Object.keys(counts);
+  sentences.sort(function(a, b) { return counts[b] - counts[a]; });
+  let topText = "";
+  let topNumber = sentences.length;
+  if (topNumber > 5) {
+    topNumber = 5;
+  }
+  for (let i = 0; i < topNumber; i++) {
+    topText = topText + "<p>" + sentences[i] + " (" + counts[sentences[i]] + " مرة)</p>";
+  }
+  document.getElementById("topSentences").innerHTML = topText;
+
+  let recentText = "";
+  let recentNumber = log.length;
+  if (recentNumber > 5) {
+    recentNumber = 5;
+  }
+  for (let i = 0; i < recentNumber; i++) {
+    recentText = recentText + "<p>" + log[i].sentence + "<br>الشريك: " + log[i].partner + " - الرد: " + log[i].response + " - " + log[i].mode + "<br>وقت الطلب: " + log[i].requestTime + "<br>وقت الاستلام: " + log[i].receiveTime + "<br>وقت الرد: " + log[i].responseTime + "</p><hr>";
+  }
+  document.getElementById("recentRequests").innerHTML = recentText;
+}
+
+function saveGoal() {
+  let goal = document.getElementById("goalInput").value.trim();
+  localStorage.setItem("tafahomGoal", goal);
+  showSpecialist();
+}
+
+function clearGoal() {
+  localStorage.removeItem("tafahomGoal");
+  showSpecialist();
+}
+
+document.getElementById("specialistBtn").onclick = function() {
+  hideAllPages();
+  hideSentence();
+  document.getElementById("specialistPage").style.display = "block";
+  showSpecialist();
+};
+
+document.getElementById("specialistBackBtn").onclick = function() {
   hideAllPages();
   document.getElementById("rolePage").style.display = "block";
   hideSentence();
